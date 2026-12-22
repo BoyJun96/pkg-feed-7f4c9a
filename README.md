@@ -1,2 +1,3 @@
-# HBTKeoxe-Updates
-HBTKeoxe releases and manual update packages.
+# Client packages
+
+Versioned client release packages.
